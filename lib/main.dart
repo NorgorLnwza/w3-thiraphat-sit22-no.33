@@ -22,7 +22,7 @@ class MyApp extends StatelessWidget {
         // กำหนดสีหลักของ app
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),  // หน้าแรกของ app
+      home: const MyHomePage(title: 'Mystery shop'),  // หน้าแรกของ app
     );
   }
 }
